@@ -11,6 +11,7 @@ This repository contains company assets for DataPopcorn.
 - `n8n-academy/`: Gamified n8n learning web app (Duolingo-inspired, unofficial; single-file, Korean).
 - `n8n-cheatsheet/`: Printable n8n cheat sheet and flashcards.
 - `mascot-doodle/`: DataPopcorn mascot doodle set (8 poses, transparent PNG) for web lessons and slides.
+- `mascot-clay/`: DataPopcorn mascot clay stop-motion puppet set (8 poses; original PNG, web 640px, cue 256px). Default mascot for web lessons since 2026-12-09.
 - `third-party/anthropic/`: Anthropic hand-drawn-style asset archive for internal reference and reuse.
 
 Each reusable collection should include:
