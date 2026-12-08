@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-12-09T00:00:00+09:00",
+  "collection": "datapopcorn-mascot-clay",
+  "version": 1,
+  "notes": [
+    "Original DataPopcorn mascot (popcorn character with pink rising chart) in a stop-motion clay puppet style.",
+    "Generated on Ludyte image mode from the official mascot and the mascot-doodle set as references (2026-12-06). The user chose this style (draft 4) as the base for the mascot series.",
+    "Default mascot for DataPopcorn web lessons from 2026-12-09 (b2b-lecture-note harness rule 12). No text or logos inside the images."
+  ],
+  "palette": {
+    "accent": "#E8506E",
+    "clay": "#F1E6D0",
+    "background": "#0F4C4F"
+  },
+  "counts": {
+    "poses": 8
+  },
+  "contact_sheet": "mascot-clay/contact-sheet.jpg",
+  "assets": [
+    {
+      "id": "mascot-clay:laptop",
+      "pose": "laptop",
+      "label_ko": "노트북 작업",
+      "description": "Typing on a laptop at a small wooden desk",
+      "use_ko": "실습 시작, 작업·대기 화면",
+      "local_path": "mascot-clay/clay-01-laptop.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-01-laptop.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-01-laptop.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:explain",
+      "pose": "explain",
+      "label_ko": "설명하기",
+      "description": "Pointing at a whiteboard with a rising pink chart",
+      "use_ko": "개념 설명, 구조도 옆",
+      "local_path": "mascot-clay/clay-02-explain.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-02-explain.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-02-explain.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:think",
+      "pose": "think",
+      "label_ko": "고민하기",
+      "description": "Hand on chin with a pink question mark",
+      "use_ko": "먼저 예측해 보기, 질문",
+      "local_path": "mascot-clay/clay-03-think.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-03-think.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-03-think.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:done",
+      "pose": "done",
+      "label_ko": "완료",
+      "description": "Thumbs up with a pink check mark",
+      "use_ko": "교시 마무리, 단계 완료",
+      "local_path": "mascot-clay/clay-04-done.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-04-done.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-04-done.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:oops",
+      "pose": "oops",
+      "label_ko": "실수·주의",
+      "description": "Hands on head, sweat drop and exclamation mark",
+      "use_ko": "막히면, 자주 하는 실수",
+      "local_path": "mascot-clay/clay-05-oops.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-05-oops.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-05-oops.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:hello",
+      "pose": "hello",
+      "label_ko": "인사",
+      "description": "Waving next to an empty whiteboard",
+      "use_ko": "교시 시작(교시 여는 카드), 표지",
+      "local_path": "mascot-clay/clay-06-hello.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-06-hello.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-06-hello.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:yay",
+      "pose": "yay",
+      "label_ko": "축하",
+      "description": "Jumping with pink stars and confetti",
+      "use_ko": "도전 과제, 과정 끝, 결과 공개",
+      "local_path": "mascot-clay/clay-07-yay.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-07-yay.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-07-yay.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    },
+    {
+      "id": "mascot-clay:check",
+      "pose": "check",
+      "label_ko": "꼼꼼히 확인",
+      "description": "Holding a magnifying glass and a note",
+      "use_ko": "성공 기준, 결과 검증",
+      "local_path": "mascot-clay/clay-08-check.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "web_path": "mascot-clay/web/clay-08-check.jpg",
+      "web_size": [
+        640,
+        640
+      ],
+      "cue_path": "mascot-clay/cue/clay-08-check.jpg",
+      "cue_size": [
+        256,
+        256
+      ],
+      "format": "png",
+      "background": "scene (teal wall, wooden table, felt rug)"
+    }
+  ]
+}
